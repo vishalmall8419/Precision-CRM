@@ -1,0 +1,32 @@
+{
+  "name": "crms-business-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,green \"npm --prefix server run dev\" \"vite\"",
+    "dev:web": "vite",
+    "dev:api": "npm --prefix server run dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "postinstall": "npm --prefix server install"
+  },
+  "dependencies": {
+    "@popperjs/core": "^2.11.8",
+    "@tabler/icons-webfont": "^3.55.0",
+    "antd": "^5.22.0",
+    "apexcharts": "^3.54.0",
+    "bootstrap": "^5.3.3",
+    "dayjs": "^1.11.13",
+    "exceljs": "^4.4.0",
+    "react": "^18.3.1",
+    "react-apexcharts": "^1.4.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11",
+    "concurrently": "^9.1.0"
+  }
+}

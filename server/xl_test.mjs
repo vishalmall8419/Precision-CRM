@@ -1,0 +1,11 @@
+import ExcelJS from 'exceljs';
+const wb=new ExcelJS.Workbook(); const ws=wb.addWorksheet('Bill');
+ws.addRows([['Item','Qty','Unit','Rate'],['Brass Rod',50,'kg',600],['Nut',1000,'pcs',2]]);
+const buf=Buffer.from(await wb.xlsx.writeBuffer());
+const B='http://127.0.0.1:5072/api';
+const t=(await (await fetch(B+'/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:'admin@example.com',password:'ChangeMe@123'})})).json()).token;
+const post=(b)=>fetch(B+'/ai/extract',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+t},body:JSON.stringify(b)});
+const r=await (await post({filename:'bill.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',data:buf.toString('base64')})).json();
+console.log(r.documentType==='purchase_bill'&&r.items.length===2&&r.items[0].rate===600?'PASS real .xlsx read with exceljs':'FAIL '+JSON.stringify(r).slice(0,300));
+const bad=await post({filename:'x.xlsx',data:Buffer.from('not an excel').toString('base64')}); console.log(bad.status===400?'PASS corrupt xlsx rejected cleanly':'FAIL '+bad.status);
+const old=await post({filename:'old.xls',data:Buffer.from('x').toString('base64')}); console.log(old.status===400?'PASS legacy .xls refused with clear message':'FAIL '+old.status);

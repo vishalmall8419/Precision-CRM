@@ -1,0 +1,151 @@
+/* Supplement for states the saved template CSS did not include (SingleFile removed unused rules). */
+.sidebar-logo .logo-small, .sidebar-logo .dark-logo { display: none; }
+[data-bs-theme="dark"] .sidebar-logo .logo-normal { display: none; }
+[data-bs-theme="dark"] .sidebar-logo .dark-logo { display: block; }
+body.mini-sidebar { --sidenav-width: 80px; }
+body.mini-sidebar .sidebar-logo .logo-normal { display: none; }
+body.mini-sidebar .sidebar-logo .logo-small { display: block; }
+body.mini-sidebar .sidebar .menu-title span, body.mini-sidebar .sidebar-menu li a span { display: none; }
+body.mini-sidebar .page-wrapper { margin-left: 80px; }
+body.slide-nav .sidebar { margin-left: 0; }
+.text-purple { color: #7F24E3 !important; }
+.bg-purple-subtle { background-color: #f1e5fc !important; }
+.border-purple { border-color: #7F24E3 !important; }
+.avatar.rounded-circle, .avatar-rounded { border-radius: 50%; }
+/* Responsive columns re-asserted after theme.css (the saved theme only kept md rules). */
+@media (min-width:992px){
+.col-lg-1{flex:0 0 auto;width:8.333333%}
+.col-lg-2{flex:0 0 auto;width:16.666667%}
+.col-lg-3{flex:0 0 auto;width:25.0%}
+.col-lg-4{flex:0 0 auto;width:33.333333%}
+.col-lg-5{flex:0 0 auto;width:41.666667%}
+.col-lg-6{flex:0 0 auto;width:50.0%}
+.col-lg-7{flex:0 0 auto;width:58.333333%}
+.col-lg-8{flex:0 0 auto;width:66.666667%}
+.col-lg-9{flex:0 0 auto;width:75.0%}
+.col-lg-10{flex:0 0 auto;width:83.333333%}
+.col-lg-11{flex:0 0 auto;width:91.666667%}
+.col-lg-12{flex:0 0 auto;width:100.0%}
+}
+@media (min-width:1200px){
+.col-xl-1{flex:0 0 auto;width:8.333333%}
+.col-xl-2{flex:0 0 auto;width:16.666667%}
+.col-xl-3{flex:0 0 auto;width:25.0%}
+.col-xl-4{flex:0 0 auto;width:33.333333%}
+.col-xl-5{flex:0 0 auto;width:41.666667%}
+.col-xl-6{flex:0 0 auto;width:50.0%}
+.col-xl-7{flex:0 0 auto;width:58.333333%}
+.col-xl-8{flex:0 0 auto;width:66.666667%}
+.col-xl-9{flex:0 0 auto;width:75.0%}
+.col-xl-10{flex:0 0 auto;width:83.333333%}
+.col-xl-11{flex:0 0 auto;width:91.666667%}
+.col-xl-12{flex:0 0 auto;width:100.0%}
+}
+@media (min-width:1400px){
+.col-xxl-1{flex:0 0 auto;width:8.333333%}
+.col-xxl-2{flex:0 0 auto;width:16.666667%}
+.col-xxl-3{flex:0 0 auto;width:25.0%}
+.col-xxl-4{flex:0 0 auto;width:33.333333%}
+.col-xxl-5{flex:0 0 auto;width:41.666667%}
+.col-xxl-6{flex:0 0 auto;width:50.0%}
+.col-xxl-7{flex:0 0 auto;width:58.333333%}
+.col-xxl-8{flex:0 0 auto;width:66.666667%}
+.col-xxl-9{flex:0 0 auto;width:75.0%}
+.col-xxl-10{flex:0 0 auto;width:83.333333%}
+.col-xxl-11{flex:0 0 auto;width:91.666667%}
+.col-xxl-12{flex:0 0 auto;width:100.0%}
+}
+.sidebar-inner { padding-top: var(--topbar-height, 56px); width: 100%; overflow-y: auto; }
+@media (min-width: 992px) { .navbar-header .logo, .navbar-header #toggle_btn2, .navbar-header .mobile-btn { display: none !important; } }
+.badge-soft-success{color:var(--success);background-color:var(--success-transparent,#e6f7ef);border-bottom:1px solid var(--success)}
+.badge-soft-warning{color:var(--warning);background-color:var(--warning-transparent,#fff6e0);border-bottom:1px solid var(--warning)}
+.badge-soft-info{color:var(--info);background-color:var(--info-transparent,#e3f8fc);border-bottom:1px solid var(--info)}
+.badge-soft-secondary{color:var(--secondary,#6c757d);background-color:#eceef0;border-bottom:1px solid var(--secondary,#6c757d)}
+.title-name{color:var(--primary);font-weight:500}
+/* md/sm columns */
+@media (min-width:576px){
+.col-sm-1{flex:0 0 auto;width:8.333333%}
+.col-sm-2{flex:0 0 auto;width:16.666667%}
+.col-sm-3{flex:0 0 auto;width:25.0%}
+.col-sm-4{flex:0 0 auto;width:33.333333%}
+.col-sm-5{flex:0 0 auto;width:41.666667%}
+.col-sm-6{flex:0 0 auto;width:50.0%}
+.col-sm-7{flex:0 0 auto;width:58.333333%}
+.col-sm-8{flex:0 0 auto;width:66.666667%}
+.col-sm-9{flex:0 0 auto;width:75.0%}
+.col-sm-10{flex:0 0 auto;width:83.333333%}
+.col-sm-11{flex:0 0 auto;width:91.666667%}
+.col-sm-12{flex:0 0 auto;width:100.0%}
+}
+@media (min-width:768px){
+.col-md-1{flex:0 0 auto;width:8.333333%}
+.col-md-2{flex:0 0 auto;width:16.666667%}
+.col-md-3{flex:0 0 auto;width:25.0%}
+.col-md-4{flex:0 0 auto;width:33.333333%}
+.col-md-5{flex:0 0 auto;width:41.666667%}
+.col-md-6{flex:0 0 auto;width:50.0%}
+.col-md-7{flex:0 0 auto;width:58.333333%}
+.col-md-8{flex:0 0 auto;width:66.666667%}
+.col-md-9{flex:0 0 auto;width:75.0%}
+.col-md-10{flex:0 0 auto;width:83.333333%}
+.col-md-11{flex:0 0 auto;width:91.666667%}
+.col-md-12{flex:0 0 auto;width:100.0%}
+}
+@media (min-width:992px){
+.col-lg-1{flex:0 0 auto;width:8.333333%}
+.col-lg-2{flex:0 0 auto;width:16.666667%}
+.col-lg-3{flex:0 0 auto;width:25.0%}
+.col-lg-4{flex:0 0 auto;width:33.333333%}
+.col-lg-5{flex:0 0 auto;width:41.666667%}
+.col-lg-6{flex:0 0 auto;width:50.0%}
+.col-lg-7{flex:0 0 auto;width:58.333333%}
+.col-lg-8{flex:0 0 auto;width:66.666667%}
+.col-lg-9{flex:0 0 auto;width:75.0%}
+.col-lg-10{flex:0 0 auto;width:83.333333%}
+.col-lg-11{flex:0 0 auto;width:91.666667%}
+.col-lg-12{flex:0 0 auto;width:100.0%}
+}
+@media (min-width:1200px){
+.col-xl-1{flex:0 0 auto;width:8.333333%}
+.col-xl-2{flex:0 0 auto;width:16.666667%}
+.col-xl-3{flex:0 0 auto;width:25.0%}
+.col-xl-4{flex:0 0 auto;width:33.333333%}
+.col-xl-5{flex:0 0 auto;width:41.666667%}
+.col-xl-6{flex:0 0 auto;width:50.0%}
+.col-xl-7{flex:0 0 auto;width:58.333333%}
+.col-xl-8{flex:0 0 auto;width:66.666667%}
+.col-xl-9{flex:0 0 auto;width:75.0%}
+.col-xl-10{flex:0 0 auto;width:83.333333%}
+.col-xl-11{flex:0 0 auto;width:91.666667%}
+.col-xl-12{flex:0 0 auto;width:100.0%}
+}
+@media (min-width:1400px){
+.col-xxl-1{flex:0 0 auto;width:8.333333%}
+.col-xxl-2{flex:0 0 auto;width:16.666667%}
+.col-xxl-3{flex:0 0 auto;width:25.0%}
+.col-xxl-4{flex:0 0 auto;width:33.333333%}
+.col-xxl-5{flex:0 0 auto;width:41.666667%}
+.col-xxl-6{flex:0 0 auto;width:50.0%}
+.col-xxl-7{flex:0 0 auto;width:58.333333%}
+.col-xxl-8{flex:0 0 auto;width:66.666667%}
+.col-xxl-9{flex:0 0 auto;width:75.0%}
+.col-xxl-10{flex:0 0 auto;width:83.333333%}
+.col-xxl-11{flex:0 0 auto;width:91.666667%}
+.col-xxl-12{flex:0 0 auto;width:100.0%}
+}
+
+/* ---- global search ---- */
+.gsearch { width: 380px; max-width: 40vw; }
+.gsearch .form-control { padding-right: 64px; }
+.gsearch-actions { gap: 2px; right: 8px !important; }
+.gsearch-actions .btn { font-size: 16px; line-height: 1; }
+.gs-spin { animation: gs-rot 1s linear infinite; }
+@keyframes gs-rot { to { transform: rotate(360deg); } }
+.gsearch-menu { position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 1080; background: var(--bs-body-bg, #fff); border: 1px solid var(--bs-border-color, #e5e7eb); border-radius: 8px; overflow: hidden; max-height: 70vh; overflow-y: auto; }
+.gsearch-item { display: flex; align-items: center; gap: 8px; padding: 8px 12px; color: var(--bs-body-color); text-decoration: none; font-size: 13px; }
+.gsearch-item:hover { background: var(--bs-tertiary-bg, #f3f4f6); }
+.gsearch-item .gs-title { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gsearch-item .gs-sub { color: var(--bs-secondary-color, #6b7280); flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gsearch-item .gs-tag { font-size: 11px; background: var(--bs-tertiary-bg, #eef2ff); padding: 1px 8px; border-radius: 10px; }
+.gsearch-ai { border-top: 1px solid var(--bs-border-color, #e5e7eb); color: var(--bs-primary); }
+.gsearch-note { padding: 8px 12px; font-size: 12px; color: var(--bs-secondary-color, #6b7280); border-bottom: 1px solid var(--bs-border-color, #e5e7eb); }
