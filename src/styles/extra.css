@@ -149,3 +149,12 @@ body.slide-nav .sidebar { margin-left: 0; }
 .gsearch-item .gs-tag { font-size: 11px; background: var(--bs-tertiary-bg, #eef2ff); padding: 1px 8px; border-radius: 10px; }
 .gsearch-ai { border-top: 1px solid var(--bs-border-color, #e5e7eb); color: var(--bs-primary); }
 .gsearch-note { padding: 8px 12px; font-size: 12px; color: var(--bs-secondary-color, #6b7280); border-bottom: 1px solid var(--bs-border-color, #e5e7eb); }
+
+/* Hide scrollbars visually while keeping scroll functional */
+html, body, * {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar, *::-webkit-scrollbar {
+  display: none;
+}
