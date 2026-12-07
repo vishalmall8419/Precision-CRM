@@ -2,6 +2,7 @@ import { useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import PageHeader from '../components/common/PageHeader';
 import Field, { Input, Select } from '../components/common/Field';
+import PartySelect from '../components/common/PartySelect';
 import LineItems from '../components/common/LineItems';
 import { KIND } from '../config/kinds';
 import { PAY_MODES } from '../config/constants';
@@ -62,7 +63,7 @@ export default function BillFormPage({ kind }) {
       )}
       <div className="card"><div className="card-body">
         <div className="row">
-          <Field label={k.partyLabel} required col="col-md-4"><Select value={f.partyId} options={parties.map((p) => ({ value: p.id, label: p.name }))} onChange={(e) => setF({ ...f, partyId: e.target.value })} placeholder={`Select ${k.partyLabel.toLowerCase()}`} /></Field>
+          <Field label={k.partyLabel} required col="col-md-4"><PartySelect coll={k.partyColl} label={k.partyLabel} value={f.partyId} onChange={(partyId) => setF({ ...f, partyId })} /></Field>
           <Field label="Date" col="col-md-4"><Input type="date" value={f.date} onChange={(e) => setF({ ...f, date: e.target.value })} /></Field>
           <Field label="Note" col="col-md-4"><Input value={f.note} onChange={(e) => setF({ ...f, note: e.target.value })} /></Field>
         </div>
