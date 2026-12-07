@@ -10,6 +10,7 @@ export default function MainLayout() {
     <div className="main-wrapper">
       <Header />
       <Sidebar />
+      <div className="sidebar-overlay" onClick={() => document.body.classList.remove('slide-nav')} />
       <div className="page-wrapper">
         <div className="content pb-0">{loading ? <div className="p-5 text-center">Loading data…</div> : <Outlet />}</div>
         <Footer />

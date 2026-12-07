@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Navigate } from 'react-router-dom';
 import { RequireAuth } from './auth/AuthContext';
 import MainLayout from './components/layout/MainLayout';
 import LoginPage, { ForgotPasswordPage, ResetPasswordPage } from './pages/LoginPage';
@@ -52,6 +52,7 @@ export default function App() {
         <Route path="rejections" element={<RejectionsPage />} />
         <Route path="material-tree" element={<MaterialTreePage />} />
         <Route path="activity" element={<ActivityLogPage />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
     </Routes>
     </Suspense>

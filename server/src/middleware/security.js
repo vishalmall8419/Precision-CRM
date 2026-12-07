@@ -18,7 +18,7 @@ export const sanitize = (req, res, next) => {
 
 // ---- cookies (no extra package) ----
 export const getCookie = (req, name) => { const m = (req.headers.cookie || '').split(';').map((c) => c.trim()).find((c) => c.startsWith(`${name}=`)); return m ? decodeURIComponent(m.slice(name.length + 1)) : ''; };
-const base = { httpOnly: true, sameSite: 'Strict', secure: env.nodeEnv === 'production', path: '/api/auth' };
+const base = { httpOnly: true, sameSite: env.nodeEnv === 'production' ? 'None' : 'Lax', secure: env.nodeEnv === 'production', path: '/api/auth' };
 export const setRefreshCookie = (res, token) => res.cookie('crms_rt', token, { ...base, maxAge: 7 * 24 * 3600 * 1000 });
 export const clearRefreshCookie = (res) => res.clearCookie('crms_rt', base);
 // CSRF defence for cookie-based endpoints: browsers cannot add this header cross-site without a CORS preflight.
