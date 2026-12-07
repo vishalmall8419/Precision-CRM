@@ -74,21 +74,15 @@ export default function PartySelect({ coll = 'vendors', label = 'Vendor', value,
               {createBtn(search.trim() ? `Create "${search.trim()}"` : `Create ${label}`)}
             </div>
           }
-          dropdownRender={(menu) => (
-            <>
-              {menu}
-              <div className="border-top p-2">{createBtn(`Create ${label}`)}</div>
-            </>
-          )}
         />
         <button
           type="button"
-          className="btn btn-outline-primary flex-shrink-0"
+          className="btn btn-outline-primary btn-sm flex-shrink-0 px-2"
           style={{ height: 38 }}
           title={`Create ${label}`}
           onClick={() => openDrawer(search)}
         >
-          <i className="ti ti-plus me-1"></i>Create {label}
+          <i className="ti ti-plus me-1"></i>New
         </button>
       </div>
 
